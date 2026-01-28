@@ -12,7 +12,6 @@ object Datos {
 /**
  * Colores utilizados
  */
-
 enum class Colores(val color: Color, val txt: String) {
     CLASE_ROJO(color = Color.Red, txt = "roxo"),
     CLASE_VERDE(color = Color.Green, txt = "verde"),
@@ -21,11 +20,20 @@ enum class Colores(val color: Color, val txt: String) {
     CLASE_START(color = Color.LightGray, txt = "Start")
 }
 
-// novos estados para os botóns
+// estados dos botóns
 enum class EstadosBotons(val nome_gal: String) {
     INICIO("Agardando..."),
     ESTADO_ROXO("Botón ROXO premido"),
     ESTADO_VERDE("Botón VERDE premido"),
     ESTADO_AZUL("Botón AZUL premido"),
     ESTADO_AMARELO("Botón AMARELO premido")
+}
+
+/**
+ * Estados auxiliares con función propia
+ */
+enum class EstadosAuxiliares(val txt: String, val conta: (String, String) -> Int) {
+    AUX1(txt = "aux1", conta = { s1, _ -> s1.length }),
+    AUX2(txt = "aux2", conta = { _, s2 -> s2.length }),
+    AUX3(txt = "aux3", conta = { s1, s2 -> s1.length + s2.length })
 }
