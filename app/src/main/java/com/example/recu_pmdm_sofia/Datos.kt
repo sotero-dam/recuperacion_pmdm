@@ -10,7 +10,7 @@ object Datos {
 }
 
 /**
- * Colores utilizados
+ * Colores utilizadoss
  */
 
 enum class Colores(val color: Color, val txt: String) {
